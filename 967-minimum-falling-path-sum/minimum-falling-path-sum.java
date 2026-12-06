@@ -32,7 +32,11 @@ class Solution {
         if(j!=col-1){
             c = fun(matrix,i+1,j+1,row,col,dp);
         }
-        return dp[i][j] = matrix[i][j]+Math.min(a,Math.min(b,c));
+        int l = Math.min(a,Math.min(b,c));
+        if(l==Integer.MAX_VALUE){
+            return dp[i][j] = Integer.MAX_VALUE;
+        }
+        return dp[i][j] = l+matrix[i][j];
 
         
     }
