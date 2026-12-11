@@ -6,7 +6,7 @@ class Solution {
             Arrays.fill(dp[i],Integer.MAX_VALUE);
         }
         int ans = Integer.MAX_VALUE;
-        for(int j=0;j<n;j++){
+        for(int j=0;j<n;j++){ 
             ans =  Math.min(ans,fun(matrix,0,j,n,n,dp));
         }
         return ans;
