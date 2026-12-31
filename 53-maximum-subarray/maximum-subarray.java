@@ -13,13 +13,14 @@ class Solution {
             
         // }
         // return max;
+        // o(n^2)
         int n = nums.length;
         int cursum = 0;
-        int maxsum = nums[0];
+        int maxsum =Integer.MIN_VALUE;
         for(int i=0;i<n;i++){
             cursum = cursum+nums[i];
             if(cursum>maxsum){
-                maxsum = cursum;
+                maxsum = Math.max(cursum,maxsum);
             }
             if(cursum<0) cursum = 0;
         }
